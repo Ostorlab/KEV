@@ -529,7 +529,7 @@ each CVE.
 | CVE-2026-119481 | JetFormBuilder (CVE-2026-119481) | Agent Asteroid |
 | CVE-2026-119923 | Babelfish for PostgreSQL TDS endpoint (CVE-2026-119923 / CVE-2026-119924; running release not observable) | Agent Asteroid |
 | CVE-2026-119924 | Babelfish for PostgreSQL TDS endpoint (CVE-2026-119923 / CVE-2026-119924; running release not observable) | Agent Asteroid |
-| CVE-2026-119977 | WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability | Nuclei + Agent Asteroid |
+| CVE-2026-119977 | WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability | Agent Asteroid |
 | CVE-2026-120446 | madong-admin-saas <= 5.1.4 - Unauthenticated Platform Tenant Management Access | Nuclei |
 | CVE-2026-120656 | OpenKruise unauthenticated pprof debug endpoint exposed (CVE-2026-120656) | Agent Asteroid |
 | CVE-2026-123158 | OpenSSH Password Authentication Bypass on musl libc (CVE-2026-123158, 'sshole') | Agent Asteroid |
